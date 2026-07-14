@@ -14,6 +14,7 @@ public class EmployeeController {
     public List<Employee>getEmployees(){
        Employee emp1= new Employee(101,"Sanjana","Software","Sanjana@google.com",100000);
        Employee emp2= new Employee(102,"Indra","Hardware","Indra@google.com",120000);
+      Employee emp3= new Employee(103,"Ram","Hardware","ram@google.com",120000);
    return Arrays.asList(emp1,emp2);
    }
 
